@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/jwx-go/mlkem/v4 v4.0.4
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.0
 )
 
 require (
